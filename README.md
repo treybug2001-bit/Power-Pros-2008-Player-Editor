@@ -7,9 +7,9 @@ It works with your own copy of the game. No game files, saves or player pictures
 
 Needs 64-bit Windows 11, or Windows 10 from version 1809 on (only tried on Windows 11). Nothing has to be installed.
 
-1. Download this repository (Code > Download ZIP) and unpack it.
-2. Run `build.cmd`. It makes `Player Editor.exe` in the same folder with the C# compiler that comes with Windows.
-3. Start `Player Editor.exe` and leave it next to the `data` folder. It finds the game's save by itself; "Open save..." picks another one.
+1. Download `PowerPros2008PlayerEditor.zip` from the [latest release](https://github.com/treybug2001-bit/Power-Pros-2008-Player-Editor/releases/latest) and unpack it.
+2. Start `Player Editor.exe` and leave it next to the `data` folder. The program is not signed, so Windows may show a warning the first time.
+3. It finds the game's save by itself; "Open save..." picks another one.
 
 ## Passwords
 
@@ -91,7 +91,7 @@ non-commercial use, so do not publish the downloads. Copies are kept in `%TEMP%\
 
 ## Building and testing
 
-The source is C# 5 and WPF, without other libraries. `Player Editor.exe --test` holds the checks (`src\Tests.cs`, `src\WindowTest.cs`); they work on copies of your own saves, which are
+`build.cmd` makes `Player Editor.exe` with the C# compiler that comes with Windows. The source is C# 5 and WPF, without other libraries. `Player Editor.exe --test` holds the checks (`src\Tests.cs`, `src\WindowTest.cs`); they work on copies of your own saves, which are
 not included.
 
 ## Credits and license
