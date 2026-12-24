@@ -1,0 +1,1247 @@
+# kind,id,name - made from the lists in the recompilation (PowerUp and PowerUp+, GPLv3); voices and faces renumbered for the 2008 game
+batting,9,Standard 1
+batting,10,Standard 2
+batting,11,Standard 3
+batting,12,Standard 4
+batting,13,Standard 5
+batting,3,Standard 6
+batting,4,Standard 7
+batting,5,Standard 8
+batting,0,Standard 9
+batting,1,Standard 10
+batting,6,Standard 11
+batting,7,Standard 12
+batting,8,Standard 13
+batting,2,Standard 14
+batting,30,Open 1
+batting,31,Open 2
+batting,32,Open 3
+batting,24,Open 4
+batting,25,Open 5
+batting,26,Open 6
+batting,20,Open 7
+batting,21,Open 8
+batting,27,Open 9
+batting,28,Open 10
+batting,29,Open 11
+batting,19,Open 12
+batting,22,Open 13
+batting,23,Open 14
+batting,14,Open 15
+batting,15,Open 16
+batting,17,Open 17
+batting,18,Open 18
+batting,16,Open 19
+batting,38,Closed 1
+batting,33,Closed 2
+batting,36,Closed 3
+batting,37,Closed 4
+batting,34,Closed 5
+batting,35,Closed 6
+batting,40,Crouching 1
+batting,39,Crouching 2
+batting,41,Crouching 3
+batting,108,Crouching 4
+batting,42,A.Miles
+batting,43,A.Rowand
+batting,44,A.Pujols
+batting,45,A.Cintron
+batting,46,A.Rodriguez
+batting,49,B.Abreu
+batting,52,C.Floyd
+batting,53,D.Ortiz
+batting,54,D.Jeter
+batting,55,D.Mirabelli
+batting,56,F.Thomas
+batting,57,G.Sheffield
+batting,58,H.Blalock
+batting,60,H.Matsui
+batting,61,J.Giambi
+batting,62,J.Franco
+batting,63,K.Matsui
+batting,64,K.Griffey Jr.
+batting,65,K.Johjima
+batting,67,K.Youkilis
+batting,68,M.Ramirez
+batting,69,M.Teahen
+batting,71,M.Young
+batting,72,M.Cairo
+batting,73,N.Garciaparra
+batting,75,R.Hernandez
+batting,76,R.Sexson
+batting,77,R.Weeks
+batting,78,S.Hairston
+batting,79,S.Taguchi
+batting,81,V.Guerrero
+batting,82,A.Iwamura
+batting,83,B.Hall
+batting,84,C.Guillen
+batting,85,C.Utley
+batting,86,D.Lee
+batting,87,I.Suzuki
+batting,88,J.Ellison
+batting,89,J.Kendall
+batting,90,J.Varitek
+batting,91,J.Thome
+batting,92,J.Damon
+batting,93,L.Overbay
+batting,94,M.Giles
+batting,95,M.Ensberg
+batting,96,R.Howard
+batting,97,S.Casey
+batting,98,T.Iguchi
+batting,99,T.Batista
+batting,100,T.Hafner
+batting,101,V.Martinez
+batting,102,A.Soriano
+batting,103,B.Phillips
+batting,104,E.Renteria
+batting,106,M.Tejada
+batting,107,S.Sosa
+batting,109,C.Counsell
+pitching,0,Overhand 1a
+pitching,13,Overhand 1b
+pitching,1,Overhand 2
+pitching,2,Overhand 3
+pitching,3,Overhand 4
+pitching,4,Overhand 5
+pitching,5,Overhand 6
+pitching,6,Overhand 7
+pitching,7,Overhand 8
+pitching,8,Overhand 9
+pitching,9,Overhand 10
+pitching,10,Overhand 11
+pitching,11,Overhand 12
+pitching,12,Overhand 13
+pitching,14,Overhand 14
+pitching,15,Overhand 15
+pitching,16,Overhand 16
+pitching,17,Overhand 17
+pitching,18,3-Quarters 1
+pitching,19,3-Quarters 2
+pitching,20,3-Quarters 3
+pitching,21,3-Quarters 4
+pitching,22,3-Quarters 5
+pitching,23,3-Quarters 6
+pitching,24,3-Quarters 7
+pitching,25,3-Quarters 8
+pitching,26,3-Quarters 9
+pitching,27,3-Quarters 10
+pitching,28,3-Quarters 11
+pitching,29,3-Quarters 12
+pitching,30,3-Quarters 13
+pitching,31,3-Quarters 14
+pitching,32,3-Quarters 15
+pitching,33,3-Quarters 16
+pitching,34,3-Quarters 17
+pitching,35,3-Quarters 18
+pitching,36,Sidearm 1
+pitching,37,Sidearm 2
+pitching,38,Sidearm 3
+pitching,39,Sidearm 4
+pitching,40,Sidearm 5
+pitching,41,Sidearm 6
+pitching,42,Sidearm 7
+pitching,43,Sidearm 8
+pitching,44,Sidearm 9
+pitching,45,Sidearm 10
+pitching,46,Submarine 1
+pitching,47,A.Otsuka
+pitching,48,B.Zito
+pitching,49,B.Penny
+pitching,50,D.Baez
+pitching,51,F.Garcia
+pitching,52,G.Maddux
+pitching,53,G.Hudson
+pitching,54,H.Okajima
+pitching,56,J.Isringhausen
+pitching,57,J.Blanton
+pitching,59,K.Igawa
+pitching,62,R.Oswalt
+pitching,63,T.Ohka
+pitching,64,T.Hoffman
+pitching,65,A.Fultz
+pitching,66,A.Benitez
+pitching,67,B.Colon
+pitching,69,B.Wagner
+pitching,70,B.Lidge
+pitching,72,C.Sabathia
+pitching,73,C.Cordero
+pitching,74,C.Schilling
+pitching,75,D.Willis
+pitching,76,E.Guardado
+pitching,78,E.Gagne
+pitching,79,F.Rodriguez
+pitching,80,G.Aquino
+pitching,81,J.Marquis
+pitching,82,J.Santana
+pitching,83,J.Verlander
+pitching,86,K.Benson
+pitching,87,M.Rivera
+pitching,89,M.Kuwata
+pitching,90,P.Byrd
+pitching,91,P.Martinez
+pitching,92,R.Clemens
+pitching,94,S.Shields
+pitching,95,S.Chacon
+pitching,98,T.Saito
+pitching,99,T.Wakefield
+pitching,103,B.Fuentes
+pitching,104,B.Shouse
+pitching,105,C.Zambrano
+pitching,107,J.Peavy
+pitching,108,P.Neshek
+pitching,109,R.Johnson
+pitching,111,J.Lopez
+pitching,112,B.Arroyo
+pitching,116,D.Matsuzaka
+pitching,118,J.Contreras
+pitching,120,M.Myers
+pitching,122,O.Hernandez
+face,244,Anime Eyes
+face,189,Round Eyes
+face,190,Oval Eyes
+face,191,Oval Eyes (Downturn)
+face,192,Thin Oval Eyes
+face,193,Intense Eyes
+face,194,Semi-Circle Eyes (Upturn)
+face,195,Semi-Circle Eyes
+face,196,Semi-Circle Eyes (Downturn)
+face,197,Round Eyes w/ Eyelids
+face,198,Round Eyes w/ Eyelids (Downturn)
+face,199,Oval Eyes w/ Wrinkle
+face,200,Oval Eyes w/ Wrinkle (Downturn)
+face,201,Semi-Circle Eyes w/ Wrinkle (Downturn)
+face,202,Pencil Thin Eyes (Upturn)
+face,203,Pencil Thin Eyes
+face,204,Pencil Thin Eyes (Downturn)
+face,205,Dot Eyes
+face,206,Thin Eyes
+face,0,Luis Gonzalez
+face,1,Shawn Green
+face,2,Brandon Webb
+face,3,Johnny Estrada
+face,4,Eric Byrnes
+face,5,Livan Hernandez
+face,6,Unknown
+face,7,Chipper Jones
+face,8,John Smoltz
+face,9,Tim Hudson
+face,10,Andruw Jones
+face,11,Edgar Renteria
+face,12,Miguel Tejada
+face,13,Ramon Hernandez
+face,14,Brian Roberts
+face,15,Kris Benson
+face,16,Melvin Mora
+face,17,Manny Ramirez
+face,18,David Ortiz
+face,19,Curt Schilling
+face,20,Josh Beckett
+face,21,Jason Varitek
+face,22,Tim Wakefield
+face,23,Derrek Lee
+face,24,Jacque Jones
+face,25,Aramis Ramirez
+face,26,Carlos Zambrano
+face,27,Greg Maddux
+face,29,Mark Buehrle
+face,30,Paul Konerko
+face,31,Jim Thome
+face,32,Jose Contreras
+face,33,Jermaine Dye
+face,34,Tadahito Iguchi
+face,35,Mike MacDougal
+face,36,Adam Dunn
+face,37,Ken Griffey Jr.
+face,38,Bronson Arroyo
+face,39,Aaron Harang
+face,40,Brandon Phillips
+face,41,Travis Hafner
+face,42,Jhonny Peralta
+face,43,Grady Sizemore
+face,44,Victor Martinez
+face,45,C.C. Sabathia
+face,46,Aaron Cook
+face,47,Jeff Francis
+face,48,Todd Helton
+face,49,Matt Holliday
+face,50,Brian Fuentes
+face,51,Kazuo Matsui
+face,52,Ivan Rodriguez
+face,53,Magglio Ordonez
+face,54,Jeremy Bonderman
+face,55,Justin Verlander
+face,56,Carlos Guillen
+face,57,Kenny Rogers
+face,58,Miguel Cabrera
+face,59,Dan Uggla
+face,60,Dontrelle Willis
+face,61,Jeremy Hermida
+face,62,Hanley Ramirez
+face,63,Lance Berkman
+face,64,Morgan Ensberg
+face,65,Roy Oswalt
+face,66,Brad Lidge
+face,67,Roger Clemens
+face,68,Mark Teahen
+face,69,David DeJesus
+face,70,Mark Redman
+face,71,Angel Berroa
+face,72,Vladimir Guerrero
+face,73,Francisco Rodriguez
+face,74,Chone Figgins
+face,75,John Lackey
+face,76,Bartolo Colon
+face,77,Rafael Furcal
+face,78,Nomar Garciaparra
+face,79,Derek Lowe
+face,80,Jeff Kent
+face,81,Takashi Saito
+face,82,Brad Penny
+face,83,Julio Lugo
+face,84,Ben Sheets
+face,85,Prince Fielder
+face,86,Carlos Lee
+face,87,Chris Capuano
+face,88,Bill Hall
+face,89,Tomo Ohka
+face,90,Joe Mauer
+face,91,Johan Santana
+face,92,Justin Morneau
+face,93,Joe Nathan
+face,94,Torii Hunter
+face,95,Carlos Delgado
+face,96,Carlos Beltran
+face,97,Pedro Martinez
+face,98,Paul Lo Duca
+face,99,David Wright
+face,100,Alex Rodriguez
+face,101,Derek Jeter
+face,102,Randy Johnson
+face,103,Jason Giambi
+face,104,Johnny Damon
+face,105,Hideki Matsui
+face,106,Bobby Abreu
+face,108,Ryan Howard
+face,109,Chase Utley
+face,110,Pat Burrell
+face,111,Brett Myers
+face,112,Barry Zito
+face,113,Eric Chavez
+face,114,Nick Swisher
+face,115,Huston Street
+face,116,Frank Thomas
+face,117,Ian Snell
+face,118,Freddy Sanchez
+face,119,Jason Bay
+face,120,Sean Casey
+face,121,Jack Wilson
+face,122,Jake Peavy
+face,123,Mike Cameron
+face,124,Mike Piazza
+face,125,Adrian Gonzalez
+face,126,Trevor Hoffman
+face,127,Jason Schmidt
+face,128,Ray Durham
+face,129,Matt Morris
+face,130,Armando Benitez
+face,131,Moises Alou
+face,132,Ichiro Suzuki
+face,133,Richie Sexson
+face,134,Raul Ibanez
+face,135,Kenji Johjima
+face,136,Adrian Beltre
+face,137,Albert Pujols
+face,138,Scott Spiezio
+face,139,Chris Carpenter
+face,140,Scott Rolen
+face,141,Jim Edmonds
+face,142,Mark Mulder
+face,143,So Taguchi
+face,144,Scott Kazmir
+face,145,Rocco Baldelli
+face,146,Jorge Cantu
+face,147,Carl Crawford
+face,148,Mark Teixeira
+face,149,Michael Young
+face,150,Akinori Otsuka
+face,151,Kevin Millwood
+face,152,Hank Blalock
+face,153,Roy Halladay
+face,154,Troy Glaus
+face,155,Vernon Wells
+face,156,B.J. Ryan
+face,157,A.J. Burnett
+face,158,Alfonso Soriano
+face,159,Austin Kearns
+face,160,Nick Johnson
+face,161,Ryan Zimmerman
+face,162,Jose Vidro
+face,168,Akinori Iwamura
+face,169,Daisuke Matsuzaka
+face,170,Kei Igawa
+face,171,Hideki Okajima
+face,172,Cole Hamels
+face,173,Anibal Sanchez
+face,174,Francisco Liriano
+face,175,Josh Johnson
+face,176,Jonathan Papelbon
+face,177,Jeff Weaver
+face,178,Matt Cain
+face,179,Delmon Young
+face,180,Mariano Rivera
+face,181,Robinson Cano
+face,182,Gary Sheffield
+face,183,Masumi Kuwata
+voice,2051,Darin Erstad
+voice,2052,David Aardsma
+voice,2053,Tony Armas
+voice,2054,Willy Aybar
+voice,2055,Greg Aquino
+voice,2057,Jeremy Accardo
+voice,2058,Chase Utley
+voice,2059,B.J. Upton
+voice,2060,Garrett Atkins
+voice,2063,Jeremy Affeldt
+voice,2064,Bobby Abreu
+voice,2065,Luis Ayala
+voice,2066,Moises Alou
+voice,2070,Bronson Arroyo
+voice,2072,Garret Anderson
+voice,2073,Marlon Anderson
+voice,2074,Brian N. Anderson
+voice,2077,Damion Easley
+voice,2078,Adam Eaton
+voice,2079,Tadahito Iguchi
+voice,2080,Maicer Izturis
+voice,2081,Cesar Izturis
+voice,2082,Jason Isringhausen
+voice,2083,Raul Ibanez
+voice,2084,Dana Eveland
+voice,2085,Brandon Inge
+voice,2086,Omar Infante
+voice,2087,Rickie Weeks
+voice,2088,Jeff Weaver
+voice,2089,Dan Wheeler
+voice,2090,Ty Wigginton
+voice,2095,Dontrelle Willis
+voice,2096,Josh Willingham
+voice,2097,Brad Wilkerson
+voice,2100,Jack Wilson
+voice,2101,C.J. Wilson
+voice,2102,Vance Wilson
+voice,2103,Randy Winn
+voice,2104,Adam Wainwright
+voice,2105,Tim Wakefield
+voice,2107,David Weathers
+voice,2108,Jake Westbrook
+voice,2109,Brandon Webb
+voice,2110,Vernon Wells
+voice,2111,Kip Wells
+voice,2112,David Wells
+voice,2113,Todd Wellemeyer
+voice,2115,Daryle Ward
+voice,2116,Jake Woods
+voice,2117,Kerry Wood
+voice,2119,Juan Uribe
+voice,2120,Randy Wolf
+voice,2121,Scott Eyre
+voice,2122,David Eckstein
+voice,2123,Kelvim Escobar
+voice,2125,Johnny Estrada
+voice,2126,Jim Edmonds
+voice,2127,Adam Everett
+voice,2128,Scott Elarton
+voice,2129,Mark Ellis
+voice,2130,Jason Ellison
+voice,2131,Brad Eldred
+voice,2132,Juan Encarnacion
+voice,2133,Edwin Encarnacion
+voice,2134,Morgan Ensberg
+voice,2135,Alan Embree
+voice,2136,Pete Orr
+voice,2137,Tomo Ohka
+voice,2138,Brad Ausmus
+voice,2139,Akinori Otsuka
+voice,2140,Dan Ortmeier
+voice,2141,Lyle Overbay
+voice,2142,Will Ohman
+voice,2143,Pablo Ozuna
+voice,2144,Roy Oswalt
+voice,2147,Miguel Olivo
+voice,2148,Rich Aurilia
+voice,2149,Scott Olsen
+voice,2150,David Ortiz
+voice,2151,Ramon Ortiz
+voice,2152,Magglio Ordonez
+voice,2153,Chad Orvella
+voice,2156,Chris Carpenter
+voice,2157,Jon Garland
+voice,2158,Austin Kearns
+voice,2159,Miguel Cairo
+voice,2160,Craig Counsell
+voice,2163,Luis Castillo
+voice,2164,Jose Castillo
+voice,2165,Ramon Castro
+voice,2166,Juan Castro
+voice,2167,Scott Kazmir
+voice,2168,Joey Gathright
+voice,2169,Jeremy Guthrie
+voice,2170,Frank Catalanotto
+voice,2171,Matt Capps
+voice,2172,Michael Cuddyer
+voice,2173,Eric Gagne
+voice,2174,Robinson Cano
+voice,2175,Chris Capuano
+voice,2176,Orlando Cabrera
+voice,2177,Fernando Cabrera
+voice,2178,Miguel Cabrera
+voice,2179,Daniel Cabrera
+voice,2180,Melky Cabrera
+voice,2181,Jose Capellan
+voice,2182,Fausto Carmona
+voice,2185,Ryan Garko
+voice,2186,Freddy Garcia
+voice,2187,Nomar Garciaparra
+voice,2188,Kiko Calero
+voice,2189,Jorge Cantu
+voice,2190,Jose Guillen
+voice,2191,Carlos Guillen
+voice,2196,Mike Cameron
+voice,2197,Jamey Carroll
+voice,2198,Shawn Camp
+voice,2202,Ray King
+voice,2203,Omar Quintanilla
+voice,2204,Humberto Quintero
+voice,2205,Eddie Guardado
+voice,2206,Robb Quinlan
+voice,2207,Jason Kubel
+voice,2208,Hong–Chih Kuo
+voice,2209,Chad Qualls
+voice,2210,Cristian Guzman
+voice,2212,Aaron Cook
+voice,2213,Franklin Gutierrez
+voice,2215,Brady Clark
+voice,2216,Tony Clark
+voice,2217,Troy Glaus
+voice,2218,Steve Kline
+voice,2219,Tom Glavine
+voice,2220,Tony Graffanino
+voice,2221,John Grabow
+voice,2222,Curtis Granderson
+voice,2223,Joe Crede
+voice,2226,Khalil Greene
+voice,2227,Coco Crisp
+voice,2228,Ken Griffey Jr.
+voice,2230,Jason Grilli
+voice,2231,Zack Greinke
+voice,2232,Juan Cruz
+voice,2233,Jose Cruz Jr.
+voice,2234,Jesse Crain
+voice,2235,Ryan Klesko
+voice,2236,Kevin Gregg
+voice,2237,Roger Clemens
+voice,2238,Matt Clement
+voice,2241,Ross Gload
+voice,2242,Gabe Gross
+voice,2243,Bobby Crosby
+voice,2244,Carl Crawford
+voice,2245,Matt Kata
+voice,2246,Matt Cain
+voice,2247,Sean Casey
+voice,2248,Jeff Keppinger
+voice,2249,Adam Kennedy
+voice,2250,Matt Guerrier
+voice,2251,Vladimir Guerrero
+voice,2252,Logan Kensing
+voice,2253,Jeff Kent
+voice,2254,Jason Kendall
+voice,2255,Chad Gaudin
+voice,2256,Tom Gordon
+voice,2259,Alex Cora
+voice,2264,Casey Kotchman
+voice,2265,Neal Cotts
+voice,2266,Mark Kotsay
+voice,2268,Paul Konerko
+voice,2269,Todd Coffey
+voice,2270,Jimmy Gobble
+voice,2271,Jonny Gomes
+voice,2272,Chris Gomez
+voice,2273,Tim Corcoran
+voice,2274,Chad Cordero
+voice,2275,Francisco Cordero
+voice,2277,Kevin Correia
+voice,2278,Jesus Colome
+voice,2279,Bartolo Colon
+voice,2280,Roman Colon
+voice,2281,John Koronka
+voice,2282,Luis Gonzalez
+voice,2283,Edgar G. Gonzalez
+voice,2285,Mike Gonzalez
+voice,2286,Adrian Gonzalez
+voice,2287,Jose Contreras
+voice,2289,Kirk Saarloos
+voice,2290,Grady Sizemore
+voice,2293,C.C. Sabathia
+voice,2297,Ervin Santana
+voice,2298,Johan Santana
+voice,2299,Duaner Sanchez
+voice,2300,Freddy Sanchez
+voice,2303,Carlos Zambrano
+voice,2305,Rudy Seanez
+voice,2306,Geoff Geary
+voice,2307,Jason Giambi
+voice,2308,Derek Jeter
+voice,2309,Ben Sheets
+voice,2310,Ryan Shealy
+voice,2311,Aaron Sele
+voice,2312,Scot Shields
+voice,2313,Mike Jacobs
+voice,2314,Chuck James
+voice,2315,Jason Jennings
+voice,2316,Gary Sheffield
+voice,2317,George Sherrill
+voice,2319,Geoff Jenkins
+voice,2320,Bobby Jenks
+voice,2321,Andrew Sisco
+voice,2322,Barry Zito
+voice,2324,Ryan Zimmerman
+voice,2325,Marcus Giles
+voice,2326,Brian Giles
+voice,2327,Brian Shouse
+voice,2328,Conor Jackson
+voice,2329,Edwin Jackson
+voice,2331,Chris Snyder
+voice,2332,Brian Schneider
+voice,2333,Jason Schmidt
+voice,2334,Skip Schumaker
+voice,2335,Scott Schoeneweis
+voice,2336,Greg Jones
+voice,2337,Andruw Jones
+voice,2338,Chipper Jones
+voice,2339,Todd Jones
+voice,2340,Jacque Jones
+voice,2341,Garrett Jones
+voice,2342,Dan Johnson
+voice,2343,Reed Johnson
+voice,2344,Kelly Johnson
+voice,2345,Tyler Johnson
+voice,2346,Nick Johnson
+voice,2349,Randy Johnson
+voice,2350,Jeff Cirillo
+voice,2351,Curt Schilling
+voice,2352,Carlos Silva
+voice,2356,Mark Sweeney
+voice,2357,Mike Sweeney
+voice,2358,Nick Swisher
+voice,2359,Jon Switzer
+voice,2360,Jeff Suppan
+voice,2361,Marco Scutaro
+voice,2362,Luke Scott
+voice,2363,Ichiro Suzuki
+voice,2367,Shannon Stewart
+voice,2368,Matt Stairs
+voice,2369,Huston Street
+voice,2370,Chris Snelling
+voice,2371,Ian Snell
+voice,2372,Justin Speier
+voice,2373,Ryan Speier
+voice,2374,Ryan Spilborghs
+voice,2375,Russ Springer
+voice,2376,John Smoltz
+voice,2377,Richie Sexson
+voice,2378,Ronny Cedeno
+voice,2379,Ryan Theriot
+voice,2380,Scott Thorman
+voice,2381,Jorge Sosa
+voice,2384,Gregg Zaun
+voice,2385,Joe Saunders
+voice,2386,Matt Thornton
+voice,2387,Rafael Soriano
+voice,2388,Alfonso Soriano
+voice,2389,J.D. Durbin
+voice,2390,Ray Durham
+voice,2391,Derrick Turnbow
+voice,2392,Jermaine Dye
+voice,2393,Scott Downs
+voice,2394,So Taguchi
+voice,2395,Jack Taschner
+voice,2396,Jeff DaVanon
+voice,2397,Julian Tavarez
+voice,2398,Chris Duffy
+voice,2399,Willy Taveras
+voice,2403,Adam Dunn
+voice,2404,Chris Duncan
+voice,2405,Vinnie Chulk
+voice,2406,Ryan Church
+voice,2407,Shawn Chacon
+voice,2410,Eric Chavez
+voice,2412,Endy Chavez
+voice,2416,Matt Diaz
+voice,2417,Mark Teahen
+voice,2419,Lenny DiNardo
+voice,2421,Mike Timlin
+voice,2424,Doug Davis
+voice,2425,Jason Davis
+voice,2426,Rajai Davis
+voice,2427,Marcus Thames
+voice,2428,Johnny Damon
+voice,2429,Mark Teixeira
+voice,2432,Chris Denorfia
+voice,2433,Joey Devine
+voice,2434,Miguel Tejada
+voice,2435,David DeJesus
+voice,2436,Robinson Tejeda
+voice,2437,Zach Duke
+voice,2438,Justin Duchscherer
+voice,2441,David Dellucci
+voice,2442,Manny Delcarmen
+voice,2443,Carlos Delgado
+voice,2445,Mark DeRosa
+voice,2446,Ryan Dempster
+voice,2447,Ryan Doumit
+voice,2448,Frank Thomas
+voice,2450,Jim Thome
+voice,2451,Salomon Torres
+voice,2452,Greg Dobbs
+voice,2453,Octavio Dotel
+voice,2454,Brett Tomko
+voice,2455,Steve Trachsel
+voice,2457,Matt Treanor
+voice,2458,Stephen Drew
+voice,2459,J.D. Drew
+voice,2460,Yorvit Torrealba
+voice,2461,Chad Tracy
+voice,2462,Brad Thompson
+voice,2463,Dioner Navarro
+voice,2467,Wil Nieves
+voice,2468,Trot Nixon
+voice,2469,Laynce Nix
+voice,2470,Dustin Nippert
+voice,2471,David Newhan
+voice,2473,Leo Nunez
+voice,2474,Joe Nathan
+voice,2475,Xavier Nady
+voice,2480,Chris Burke
+voice,2481,Lance Berkman
+voice,2482,Jason Bergmann
+voice,2483,Ambiorix Burgos
+voice,2486,J.J. Hardy
+voice,2487,Rich Harden
+voice,2488,Corey Hart
+voice,2489,Paul Byrd
+voice,2490,Josh Bard
+voice,2492,Jason Bartlett
+voice,2493,A.J. Burnett
+voice,2496,Esteban German
+voice,2498,Jeremy Hermida
+voice,2499,Clint Barmes
+voice,2500,Justin Verlander
+voice,2501,Mark Buehrle
+voice,2502,Eric Byrnes
+voice,2504,Freddie Bynum
+voice,2505,Chris Heintz
+voice,2506,J.P. Howell
+voice,2507,Bob Howry
+voice,2508,Ronny Paulino
+voice,2509,Danys Baez
+voice,2510,Paul Bako
+voice,2512,Javier Vazquez
+voice,2514,Corey Patterson
+voice,2517,Brandon Backe
+voice,2518,John Buck
+voice,2519,Scott Hatteberg
+voice,2520,Juan Padilla
+voice,2521,Vicente Padilla
+voice,2522,Miguel Batista
+voice,2523,Orlando Hudson
+voice,2524,Tim Hudson
+voice,2525,Carl Pavano
+voice,2526,Aubrey Huff
+voice,2527,Travis Hafner
+voice,2528,Roy Halladay
+voice,2529,Rod Barajas
+voice,2530,Aaron Harang
+voice,2534,Jason Varitek
+voice,2535,Claudio Vargas
+voice,2536,Jason Vargas
+voice,2538,Jose Valverde
+voice,2541,Michael Barrett
+voice,2542,Pat Burrell
+voice,2546,Javier Valentin
+voice,2547,Ryan Howard
+voice,2549,Torii Hunter
+voice,2550,Nick Punto
+voice,2551,Mike Hampton
+voice,2555,A.J. Pierzynski
+voice,2556,Jake Peavy
+voice,2557,Oscar Villarreal
+voice,2558,Juan Pierre
+voice,2559,Shane Victorino
+voice,2560,Luis Vizcaino
+voice,2561,Omar Vizquel
+voice,2562,Erik Bedard
+voice,2563,Jose Vidro
+voice,2564,Joel Pineiro
+voice,2566,Aaron Hill
+voice,2567,Rich Hill
+voice,2568,Shea Hillenbrand
+voice,2569,Ron Villone
+voice,2570,Eric Hinske
+voice,2571,Rafael Furcal
+voice,2572,Kyle Farnsworth
+voice,2575,Chone Figgins
+voice,2577,Brandon Phillips
+voice,2580,Prince Fielder
+voice,2581,Chris Bootcheck
+voice,2583,Aaron Boone
+voice,2584,Pedro Feliz
+voice,2585,Scott Feldman
+voice,2586,Brian Fuentes
+voice,2587,Lew Ford
+voice,2588,Casey Fossum
+voice,2589,Josh Fogg
+voice,2593,Taylor Buchholz
+voice,2594,Dave Bush
+voice,2595,J.J. Putz
+voice,2596,Albert Pujols
+voice,2598,Emil Brown
+voice,2602,Chad Bradford
+voice,2603,Milton Bradley
+voice,2604,Geoff Blum
+voice,2605,Ryan Franklin
+voice,2606,Julio Franco
+voice,2607,Henry Blanco
+voice,2609,Jeff Francoeur
+voice,2610,Jeff Francis
+voice,2611,Frank Francisco
+voice,2612,Joe Blanton
+voice,2613,Ryan Freel
+voice,2614,Jorge Julio
+voice,2616,Ben Broussard
+voice,2619,Brian Bruney
+voice,2620,Willie Bloomquist
+voice,2622,Jason Frasor
+voice,2623,Casey Blake
+voice,2624,Hank Blalock
+voice,2626,Cliff Floyd
+voice,2629,Randy Flores
+voice,2630,Jonathan Broxton
+voice,2631,Scott Proctor
+voice,2632,Doug Brocail
+voice,2634,Jerry Hairston Jr.
+voice,2635,Scott Hairston
+voice,2636,Jason Bay
+voice,2637,Jeff Baker
+voice,2638,Scott Baker
+voice,2639,Jay Payton
+voice,2640,Joe Beimel
+voice,2641,Jonah Bayliss
+voice,2642,Aaron Heilman
+voice,2643,Angel Pagan
+voice,2644,Brayan Pena
+voice,2645,Tony Pena
+voice,2646,Wily Mo Pena
+voice,2647,Carlos Pena
+voice,2648,Josh Beckett
+voice,2649,Rafael Betancourt
+voice,2650,Yuniesky Betancourt
+voice,2651,Andy Pettitte
+voice,2652,Brad Penny
+voice,2653,Armando Benitez
+voice,2654,Brad Hennessey
+voice,2655,Gary Bennett
+voice,2656,Joaquin Benoit
+voice,2657,Jhonny Peralta
+voice,2658,Joel Peralta
+voice,2659,Ronnie Belliard
+voice,2660,Matt Belisle
+voice,2662,Carlos Beltran
+voice,2663,Adrian Beltre
+voice,2664,Todd Helton
+voice,2665,Felix Hernandez
+voice,2667,Livan Hernandez
+voice,2668,Ramon Hernandez
+voice,2670,Orlando Hernandez
+voice,2671,Wes Helms
+voice,2674,Odalis Perez
+voice,2676,Oliver Perez
+voice,2680,Sean Henn
+voice,2682,Clay Hensley
+voice,2685,Mark Hendrickson
+voice,2686,Blaine Boyer
+voice,2687,Rob Bowen
+voice,2688,LaTroy Hawkins
+voice,2689,Joe Borchard
+voice,2690,Jose Bautista
+voice,2691,Denny Bautista
+voice,2692,Brad Hawpe
+voice,2693,Bill Hall
+voice,2694,Toby Hall
+voice,2695,Josh Paul
+voice,2696,Jorge Posada
+voice,2698,Scott Podsednik
+voice,2699,Trevor Hoffman
+voice,2700,Placido Polanco
+voice,2702,Matt Holliday
+voice,2705,Joe Borowski
+voice,2707,Sidney Ponson
+voice,2708,Jeremy Bonderman
+voice,2710,Shaun Marcum
+voice,2711,Jason Marquis
+voice,2712,Donnie Murphy
+voice,2713,Jason Michaels
+voice,2714,Brett Myers
+voice,2715,Mike Myers
+voice,2716,Aaron Miles
+voice,2717,Paul McAnulty
+voice,2718,Brian McCann
+voice,2720,Mike MacDougal
+voice,2721,John McDonald
+voice,2722,Dallas McPherson
+voice,2723,Macay McBride
+voice,2724,Nate McLouth
+voice,2728,Rob Mackowiak
+voice,2729,Dustin McGowan
+voice,2732,Gary Matthews Jr.
+voice,2733,Greg Maddux
+voice,2734,Alejandro Machado
+voice,2735,Kazuo Matsui
+voice,2736,Hideki Matsui
+voice,2737,Brandon McCarthy
+voice,2738,Julio Mateo
+voice,2739,Ryan Madson
+voice,2740,Paul Maholm
+voice,2741,Mark Mulder
+voice,2742,Andy Marte
+voice,2743,Damaso Marte
+voice,2744,Victor Martinez
+voice,2745,Pedro Martinez
+voice,2746,Ramon Martinez
+voice,2747,Mike Maroth
+voice,2748,Scott Munter
+voice,2749,Sergio Mitre
+voice,2750,Trever Miller
+voice,2752,Kevin Millwood
+voice,2753,Doug Mientkiewicz
+voice,2754,Mike Mussina
+voice,2756,John Maine
+voice,2758,Brandon Medders
+voice,2759,Gil Meche
+voice,2760,Randy Messenger
+voice,2761,Adam Melhuse
+voice,2762,Cla Meredith
+voice,2763,Kevin Mench
+voice,2764,Jamie Moyer
+voice,2765,Joe Mauer
+voice,2767,Matt Murton
+voice,2768,Melvin Mora
+voice,2769,Chad Moeller
+voice,2770,Brian Moehler
+voice,2771,Guillermo Mota
+voice,2772,Kendry Morales
+voice,2773,Bengie Molina
+voice,2774,Jose Molina
+voice,2775,Yadier Molina
+voice,2776,Matt Morris
+voice,2777,Justin Morneau
+voice,2778,Craig Monroe
+voice,2781,Delmon Young
+voice,2783,Chris Young
+voice,2784,Michael Young
+voice,2785,Dmitri Young
+voice,2786,Kevin Youkilis
+voice,2787,B.J. Ryan
+voice,2788,Brandon Lyon
+voice,2789,David Wright
+voice,2790,Jamey Wright
+voice,2791,Jaret Wright
+voice,2792,Scott Linebrink
+voice,2793,Mike Rouse
+voice,2794,Jon Rauch
+voice,2795,John Lackey
+voice,2798,Aramis Ramirez
+voice,2799,Elizardo Ramirez
+voice,2800,Manny Ramirez
+voice,2801,Hanley Ramirez
+voice,2802,Mike Lamb
+voice,2803,Jason LaRue
+voice,2804,Adam LaRoche
+voice,2805,Ryan Langerhans
+voice,2806,Carlos Lee
+voice,2807,Derrek Lee
+voice,2808,Cliff Lee
+voice,2809,Brandon League
+voice,2810,Chris Reitsma
+voice,2811,Eric Reed
+voice,2812,Jon Lieber
+voice,2813,Alex Rios
+voice,2814,David Riske
+voice,2815,Brad Lidge
+voice,2816,Juan Rivera
+voice,2818,Mariano Rivera
+voice,2819,Francisco Liriano
+voice,2820,Ted Lilly
+voice,2821,Royce Ring
+voice,2823,Juan Rincon
+voice,2824,Todd Linden
+voice,2825,Fred Lewis
+voice,2826,Carlos Ruiz
+voice,2827,Julio Lugo
+voice,2828,Braden Looper
+voice,2832,Gerald Laird
+voice,2833,Chris Ray
+voice,2834,Al Reyes
+voice,2835,Anthony Reyes
+voice,2836,Jose Reyes
+voice,2841,Mark Redman
+voice,2842,Ricky Ledee
+voice,2843,Wilfredo Ledezma
+voice,2844,Mike Redmond
+voice,2845,Jason Repko
+voice,2846,Anthony Lerew
+voice,2847,Edgar Renteria
+voice,2848,Esteban Loaiza
+voice,2849,Noah Lowry
+voice,2850,Derek Lowe
+voice,2851,Kameron Loe
+voice,2852,Mike Lowell
+voice,2853,Nook Logan
+voice,2854,Kyle Lohse
+voice,2855,Arthur Rhodes
+voice,2856,Scott Rolen
+voice,2857,Brian Lawrence
+voice,2858,Aaron Rowand
+voice,2859,Francisco Rosario
+voice,2860,Kenny Rogers
+voice,2861,Cody Ross
+voice,2862,David Ross
+voice,2863,Paul Lo Duca
+voice,2864,Fernando Rodney
+voice,2865,Francisco Rodriguez
+voice,2866,Wandy Rodriguez
+voice,2868,Ivan Rodriguez
+voice,2869,Alex Rodriguez
+voice,2871,Brian Roberts
+voice,2872,Dave Roberts
+voice,2873,Nate Robertson
+voice,2874,Kenny Lofton
+voice,2875,Oscar Robles
+voice,2876,Jose Lopez
+voice,2880,Felipe Lopez
+voice,2882,J.C. Romero
+voice,2883,Jimmy Rollins
+voice,2884,Mark Loretta
+voice,2885,Jayson Werth
+voice,2886,Michael Wuertz
+voice,2887,Matt Wise
+voice,2888,Billy Wagner
+voice,2889,Ryan Wagner
+voice,2890,Jarrod Washburn
+voice,2894,Chien–Ming Wang
+voice,2895,Kenji Johjima
+voice,2896,Kei Igawa
+voice,2897,Daisuke Matsuzaka
+voice,2899,Mark Grudzielanek
+voice,2900,Andre Ethier
+voice,2901,Erick Aybar
+voice,2902,Alfredo Amezaga
+voice,2907,Reggie Willits
+voice,2908,Dan Uggla
+voice,2913,Ian Kinsler
+voice,2917,Tom Gorzelanny
+voice,2919,Bobby Seay
+voice,2922,Josh Johnson
+voice,2925,Chris Stewart
+voice,2929,Mike Napoli
+voice,2930,Pat Neshek
+voice,2931,Jamie Burke
+voice,2932,Jason Hirsh
+voice,2936,Felix Pie
+voice,2939,Jonathan Papelbon
+voice,2940,Wilson Valdez
+voice,2941,Josh Phelps
+voice,2942,Martin Prado
+voice,2946,Michael Bourn
+voice,2947,Sean Marshall
+voice,2948,Tommy Murphy
+voice,2949,Nick Markakis
+voice,2953,Miguel Montero
+voice,2954,Brendan Ryan
+voice,2961,Javier Lopez
+voice,2964,Kelly Shoppach
+voice,2965,Rocco Baldelli
+voice,2966,Takashi Saito
+voice,2968,Shin–Soo Choo
+voice,2969,Byung–Hyun Kim
+voice,2970,Chan Ho Park
+voice,2973,Matt Albers
+voice,2976,Chris Iannetta
+voice,2978,Akinori Iwamura
+voice,2979,Joe Inglett
+voice,2980,Rick Vanden Hurk
+voice,2981,Jered Weaver
+voice,2984,Carlos Villanueva
+voice,2992,Micah Owings
+voice,2993,Henry Owens
+voice,2994,Hideki Okajima
+voice,2995,Michael O'Connor
+voice,2997,Darren Oliver
+voice,2998,Jeff Karstens
+voice,2999,Lee Gardner
+voice,3001,Santiago Casilla
+voice,3009,Josh Kinney
+voice,3010,Kason Gabbard
+voice,3011,Kevin Cameron
+voice,3012,Tony Gwynn
+voice,3013,Carlos Quentin
+voice,3014,Kevin Kouzmanoff
+voice,3015,Angel Guzman
+voice,3018,Sean Green
+voice,3019,Jae–Kuk Ryu
+voice,3020,Nelson Cruz
+voice,3021,Alberto Callaspo
+voice,3022,Gary Glover
+voice,3026,Howie Kendrick
+voice,3027,Matt Kemp
+voice,3029,Alex Gordon
+voice,3030,Manny Corpas
+voice,3033,Chris Coste
+voice,3035,Carlos Gomez
+voice,3041,Clay Condrey
+voice,3048,Anibal Sanchez
+voice,3049,Angel Sanchez
+voice,3051,Jonathan Sanchez
+voice,3052,Humberto Sanchez
+voice,3054,Chris Sampson
+voice,3056,James Shields
+voice,3060,Casey Janssen
+voice,3063,Jim Johnson
+voice,3065,Ryan Sweeney
+voice,3067,Chris Schroder
+voice,3071,Kyle Snyder
+voice,3072,Joel Zumaya
+voice,3073,Matt Smith
+voice,3074,Joe Smith
+voice,3075,Doug Slaten
+voice,3080,Ben Zobrist
+voice,3081,Joakim Soria
+voice,3082,Jeremy Sowers
+voice,3083,Chad Durbin
+voice,3091,Taylor Tankersley
+voice,3092,John Danks
+voice,3093,Rocky Cherry
+voice,3094,Matt Chico
+voice,3095,Alejandro De Aza
+voice,3100,Elijah Dukes
+voice,3105,Troy Tulowitzki
+voice,3109,Greg Norton
+voice,3110,Ricky Nolasco
+voice,3111,Kurt Birkins
+voice,3115,Jared Burton
+voice,3119,Travis Buck
+voice,3121,Luke Hudson
+voice,3122,Brian Bannister
+voice,3123,Josh Hamilton
+voice,3124,Cole Hamels
+voice,3125,Brendan Harris
+voice,3128,Robby Hammock
+voice,3129,Devern Hansack
+voice,3130,Justin Hampson
+voice,3140,Shawn Hill
+voice,3141,Renyel Pinto
+voice,3146,Pedro Feliciano
+voice,3152,Kevin Frandsen
+voice,3153,Chris Britton
+voice,3154,Chad Billingsley
+voice,3158,Bill Bray
+voice,3159,Brian Burres
+voice,3160,Jesus Flores
+voice,3161,John Bale
+voice,3164,Yusmeiro Petit
+voice,3165,Dustin Pedroia
+voice,3167,Mike Pelfrey
+voice,3171,Rafael Perez
+voice,3173,Micah Bowie
+voice,3179,Norris Hopper
+voice,3181,Dave Borkowski
+voice,3182,Sean White
+voice,3183,Boof Bonser
+voice,3187,Russell Martin
+voice,3189,Zach Miner
+voice,3191,Nick Masset
+voice,3192,Scott Mathieson
+voice,3193,Tom Mastny
+voice,3198,Carlos Marmol
+voice,3202,Andrew Miller
+voice,3204,Lastings Milledge
+voice,3210,Peter Moylan
+voice,3212,Dustin Moseley
+voice,3213,Gustavo Molina
+voice,3216,Brandon Morrow
+voice,3217,Tyler Yates
+voice,3223,Mike Rabelo
+voice,3224,Ramon Ramirez
+voice,3226,Andy LaRoche
+voice,3227,Shawn Riggans
+voice,3230,Wes Littleton
+voice,3231,Bobby Livingston
+voice,3232,Saul Rivera
+voice,3233,Adam Lind
+voice,3234,Matt Lindstrom
+voice,3235,Ruddy Lugo
+voice,3236,John Rheinecker
+voice,3237,Jon Lester
+voice,3238,Mark Lowe
+voice,3239,Adam Loewen
+voice,3240,Boone Logan
+voice,3241,Ryan Rowland–Smith
+voice,4468,Great Johnson
+voice,4471,Great Thompson
+voice,4474,Great Miller
+voice,4475,Great Kennedy
+voice,4476,Great Gordon
+voice,4477,Great Young
+voice,4789,Great Cruz
+saved,3840,Catalanotto
+saved,3841,J.Encarnacion
+saved,3865,E.Encarnacion
+saved,3842,Garciaparra
+saved,3843,Griffey Jr.
+saved,3844,Grudzielanek
+saved,3875,L.Hernandez
+saved,3850,O.Hernandez
+saved,3856,R.Hernandez
+saved,3872,F.Hernandez
+saved,3847,Isringhausen
+saved,3848,A.Rodriguez
+saved,3849,I.Rodriguez
+saved,3884,F.Rodriguez
+saved,3874,W.Rodriguez
+saved,3851,Mientkiewicz
+saved,3852,Schoeneweis
+saved,3853,Hairston Jr.
+saved,3854,Hillenbrand
+saved,3857,Matthews Jr.
+saved,3858,J.Patterson
+saved,3859,C.Patterson
+saved,3860,Duchscherer
+saved,3861,F.Francisco
+saved,3880,B.Francisco
+saved,3863,Hendrickson
+saved,3868,R.Betancourt
+saved,3877,Y.Betancourt
+saved,3869,Abercrombie
+saved,3887,Rowland–Smith
+saved,3878,Quintanilla
+saved,3881,Billingsley
+saved,3888,Vanden Hurk
+saved,3867,Van Benschoten
+saved,3893,Pignatiello
+saved,3895,E.Patterson
+saved,3896,Saltalamacchia
+saved,3897,Sonnanstine
+saved,3899,Chamberlain
+saved,3900,S.Rodriguez
+saved,3901,Lillibridge

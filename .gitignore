@@ -1,0 +1,17 @@
+# Made by build.cmd
+*.exe
+*.pdb
+
+# Yours, not the project's: folder path, eye picks
+editor-settings.txt
+eye-picks.txt
+
+# Never the game's own files, saves or downloaded pictures
+*.dat
+*.pack
+*.bin
+*.iso
+*.wbfs
+*.dol
+*.jpg
+*.png
